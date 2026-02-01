@@ -1,0 +1,32 @@
+# Environment variables and secrets
+.env
+*.env
+!.env.example
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Backtest results (can be regenerated)
+backtest_results.json
+
+# OS files
+Thumbs.db
